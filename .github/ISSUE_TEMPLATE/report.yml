@@ -1,0 +1,56 @@
+name: 公开脱敏记录 / Redacted public report
+description: 个人经历、对照与开发者反馈。Public summaries only. No attachments.
+title: "[记录 / Report] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **GitHub 用户名和内容会公开。请勿上传附件或粘贴私人信息。**
+        Your GitHub identity and answers will be public. Keep originals offline.
+        [不公开发帖的选择题表单 / Structured form](https://wechat-user-rights.harrison-brown359816.chatgpt.site)
+  - type: dropdown
+    id: topic
+    attributes:
+      label: 事件类型 / Topic
+      options:
+        - 功能或账号限制 / Account or feature restriction
+        - 风险标记 / Risk warning
+        - 申诉过程 / Appeal process
+        - 数据与隐私 / Privacy or data access
+        - 截图或辅助操作 / Screen capture or assistive tools
+        - 开源项目 / Open-source project
+        - 正常使用或其他对照 / Comparison
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: 大致月份及使用场景 / Approximate month and context
+      description: 请勿提及单位、活动全名或账号。Omit employers, named events and accounts.
+  - type: input
+    id: observed
+    attributes:
+      label: 亲历事实与平台说明 / Observation and explanation received
+      description: 只写脱敏摘要，推测另标。Summarize and flag any assumptions.
+    validations:
+      required: true
+  - type: input
+    id: result
+    attributes:
+      label: 申诉次数、实际投入、等待及结果 / Attempts, effort, wait and outcome
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: 仅列证据类型或公开出处 / Evidence types or public sources only
+      description: 不要上传附件或私人链接。No files or private links.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 发布前确认 / Before posting
+      options:
+        - label: 我了解此帖公开且可被存档，已去除个人信息。I understand this is public, may be archived and contains no personal details.
+          required: true
+        - label: 这是亲历记录，未重复投稿。First-hand report, no duplicate submission.
+          required: true
